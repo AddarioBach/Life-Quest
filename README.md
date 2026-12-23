@@ -33,6 +33,8 @@ signed with a paid certificate.
 
 ## Update
 
+When there is a new version, a link to this page appears at the bottom of the game (from version 1.1).
+
 Close the game, download the new version the same way and replace the old one. Your progress is kept.
 
 ## Your progress
